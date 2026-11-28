@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Analizador de feedback de clientes asistido por IA local (DeepSeek).">
+    <title>AI Customer Feedback Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main>
+        <h1>AI Customer Feedback Analyzer</h1>
+        <p class="subtitle">Analizador de feedback de clientes asistido por IA local (DeepSeek).</p>
+
+        <form id="app-form">
+        <div class="field">
+            <label for="feedback">Feedback</label>
+            <textarea id="feedback" name="feedback" placeholder="Pega aquí el feedback del cliente..." required></textarea>
+        </div>
+            <button type="submit" id="submit-button">Enviar</button>
+        </form>
+
+        <h2>Resultado</h2>
+        <pre id="output">El resultado aparecerá aquí...</pre>
+    </main>
+
+    <script src="/static/script.js" defer></script>
+</body>
+</html>
